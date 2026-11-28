@@ -145,7 +145,7 @@ const REGION_COLORS = {
   iris:     "#67e8f9",  // cyan
   eye:      "#93c5fd",  // light blue
   eyebrow:  "#fde68a",  // yellow
-  lip:      "#f87171",  // coral / red
+  lip:      "#ff4db8",  // coral / red -> pink
   nose:     "#c084fc",  // lilac / purple
   general:  "rgba(200,200,200,0.6)"  // subtle white
 };
